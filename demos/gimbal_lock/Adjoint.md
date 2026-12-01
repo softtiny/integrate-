@@ -14,6 +14,11 @@ A = \begin{bmatrix} 2 & 5 & 3 \\ 4 & 7 & 0\end{bmatrix}\\
 A^{T} = \begin{bmatrix} 2 & 4 \\ 5 & 7 \\ 3 & 0\end{bmatrix}\\
 ```
 
+$$
+A = \begin{bmatrix} 2 & 5 & 3 \\ 4 & 7 & 0\end{bmatrix}\\
+A^{T} = \begin{bmatrix} 2 & 4 \\ 5 & 7 \\ 3 & 0\end{bmatrix}\\
+$$
+
 ### Determinant of Transpose of a Matrix
 
 The determinant of the transpose of a matrix A is equal to the determinant of A itself
