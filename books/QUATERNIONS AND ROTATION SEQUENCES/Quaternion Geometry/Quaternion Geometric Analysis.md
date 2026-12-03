@@ -73,4 +73,13 @@ Take $q_1 = \cos\frac{\pi}{4} + \mathbf{i}\sin\frac{\pi}{4}$ and $q_2 = \cos\fra
 
 $$q_2 q_1 = \tfrac{1}{2} + \tfrac{1}{2}\mathbf{i} + \tfrac{1}{2}\mathbf{j} + \tfrac{1}{2}\mathbf{k}$$
 
-Since $\cos\frac{\theta}{2} = \frac{1}{2}$, we get $\theta = \frac{2\pi}{3}$, and the axis is $\frac{1}{\sqrt{3}}(1,1,1)$. Two quarter-turns about perpendicular axes combine to a $120^\circ$ rotation about the body diagonal, which is a standard result.
+
+
+----
+ For $q_1 = \frac{1+\mathbf{i}}{\sqrt{2}}$ and $q_2 = \frac{1+\mathbf{j}}{\sqrt{2}}$, the product is
+
+$$q_2 q_1 = \tfrac{1}{2}\left(1 + \mathbf{i} + \mathbf{j} + \mathbf{j}\mathbf{i}\right) = \tfrac{1}{2} + \tfrac{1}{2}\mathbf{i} + \tfrac{1}{2}\mathbf{j} - \tfrac{1}{2}\mathbf{k}$$
+
+since $\mathbf{j}\mathbf{i} = -\mathbf{k}$. The $\mathbf{k}$ coefficient is negative, so the axis is $\frac{1}{\sqrt{3}}(1,1,-1)$.
+
+Since $\cos\frac{\theta}{2} = \frac{1}{2}$, we get $\theta = \frac{2\pi}{3}$, and the axis is $\frac{1}{\sqrt{3}}(1,1,-1)$. Two quarter-turns about perpendicular axes combine to a $120^\circ$ rotation about the body diagonal, which is a standard result.
