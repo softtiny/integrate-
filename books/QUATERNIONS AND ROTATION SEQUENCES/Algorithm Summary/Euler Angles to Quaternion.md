@@ -115,4 +115,10 @@ $$
 
 Check: $N(q) = \tfrac14 + \tfrac14 + \tfrac14 + \tfrac14 = 1$. ✓
 
+
+---
+
 Sanity check: with $\theta = 0$, this should equal the single rotation $q_z(90^\circ)\otimes q_x(90^\circ)$. The expression gives $\tfrac12(1 + i + k)$, which is consistent with the sequence being yaw about $z$ then roll about $x$.
+
+
+- $\tfrac12(1 + i + k)$ for $q_z(90^\circ)\otimes q_x(90^\circ)$. The correct product is $\tfrac12(1 + i + j + k)$. The scalar part is $\tfrac12$ and the vector part is $\left(\tfrac12, \tfrac12, \tfrac12\right)$, because the cross product $k \times i = j$ contributes the $j$ term.
