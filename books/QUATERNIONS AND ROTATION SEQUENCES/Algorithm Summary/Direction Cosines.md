@@ -60,7 +60,7 @@ $$
 \end{pmatrix}
 $$
 
-**Convention warning:** this matrix is the transpose of the active rotation matrix $\mathbf{R}(q)$ from the earlier rotation-operator answer. The active matrix rotates a vector, while the direction cosine matrix (passive, or coordinate-transformation form) describes how the frame's axes are oriented. Many texts use one convention and some use the other, so check which one Kuipers uses before comparing signs.
+**Convention warning:** this matrix is the transpose of the active rotation matrix $\mathbf{R}(q)$. The active matrix rotates a vector, while the direction cosine matrix (passive, or coordinate-transformation form) describes how the frame's axes are oriented. Many texts use one convention and some use the other, so check which one Kuipers uses before comparing signs.
 
 ## 5. Direction Cosine Matrix to Quaternion
 

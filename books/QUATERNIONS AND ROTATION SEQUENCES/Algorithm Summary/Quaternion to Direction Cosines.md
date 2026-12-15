@@ -15,7 +15,7 @@ $$
 
 ## 2. Active and Passive Forms
 
-The active matrix $\mathbf{R}(q)$ (from the rotation operator answer) rotates vectors. The passive matrix $\mathbf{C}(q)$, the direction cosine matrix, has entries $C_{ij} = \hat{e}_i' \cdot \hat{e}_j$. They are transposes of each other:
+The active matrix $\mathbf{R}(q)$ rotates vectors. The passive matrix $\mathbf{C}(q)$, the direction cosine matrix, has entries $C_{ij} = \hat{e}_i' \cdot \hat{e}_j$. They are transposes of each other:
 
 $$
 \mathbf{C}(q) = \mathbf{R}(q)^T = \mathbf{R}(q^*)

@@ -33,7 +33,7 @@ $$
 q = q_C(\gamma) \otimes q_B(\beta) \otimes q_A(\alpha)
 $$
 
-The later rotation sits on the left, following the composition rule from the rotation operator answer. 
+The later rotation sits on the left, following the composition rule. 
 
 ## 4. Euler Angles to Quaternion: General Formula
 

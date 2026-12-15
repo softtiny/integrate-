@@ -14,7 +14,7 @@ That is, $\hat{u}$ is an eigenvector of $\mathbf{R}$ with eigenvalue $1$.
 
 ## 2. Axis-Angle to Quaternion
 
-Using the unit quaternion convention from the rotation operator answer:
+Using the unit quaternion convention:
 
 $$
 q = q_0 + q_1 i + q_2 j + q_3 k = \cos\frac{\theta}{2} + \sin\frac{\theta}{2}\left(u_1 i + u_2 j + u_3 k\right)

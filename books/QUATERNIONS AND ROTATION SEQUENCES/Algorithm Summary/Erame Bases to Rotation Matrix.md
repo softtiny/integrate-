@@ -42,8 +42,6 @@ $$
 = \mathbf{R}^T, \qquad C_{ij} = \hat{e}_i' \cdot \hat{e}_j
 $$
 
-This is the same $C_{ij}$ definition used in the direction cosines answer. The two forms differ only by transposition.
-
 ## 3. Orthonormality Check
 
 Because $\mathbf{R}$ is orthogonal:
@@ -80,7 +78,7 @@ $$
 \mathbf{R}(q)\,\hat{x} = \hat{e}_1', \qquad \mathbf{R}(q)\,\hat{y} = \hat{e}_2', \qquad \mathbf{R}(q)\,\hat{z} = \hat{e}_3'
 $$
 
-Have a rotated frame, can recover a quaternion by first building $\mathbf{R}$ from its basis vectors and then applying the matrix-to-quaternion conversion from the direction cosines answer, using the appropriate transpose for convention.
+Have a rotated frame, can recover a quaternion by first building $\mathbf{R}$ from its basis vectors and then applying the matrix-to-quaternion conversion, using the appropriate transpose for convention.
 
 ## 6. Algorithm Steps
 
@@ -117,4 +115,4 @@ $$
 
 Check: $C_{12} = \hat{e}_1' \cdot \hat{e}_2 = 1$ and $C_{21} = \hat{e}_2' \cdot \hat{e}_1 = -1$, as expected.
 
-This matches the quaternion $q = \frac{1}{\sqrt{2}}(1 + k)$ for the same $90^\circ$ rotation about $z$, since $\mathbf{R}(q)$ from the rotation operator answer gives the same matrix.
+This matches the quaternion $q = \frac{1}{\sqrt{2}}(1 + k)$ for the same $90^\circ$ rotation about $z$, since $\mathbf{R}(q)$  gives the same matrix.
