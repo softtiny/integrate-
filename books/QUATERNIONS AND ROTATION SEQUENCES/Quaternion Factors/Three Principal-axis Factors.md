@@ -74,19 +74,4 @@ These formulas are valid for $\cos\beta \neq 0$, that is, $R_{13} \neq \pm 1$.
 
 There are 12 such sequences in total: 6 Tait-Bryan sequences, where all three axes are different (such as $\mathbf{i}\mathbf{j}\mathbf{k}$, $\mathbf{k}\mathbf{j}\mathbf{i}$, and so on), and 6 Euler sequences, where the first and last axes match (such as $\mathbf{i}\mathbf{j}\mathbf{i}$ or $\mathbf{k}\mathbf{i}\mathbf{k}$). Each one has its own singular set. For Euler sequences the singularity occurs when the middle angle is $0$ or $\pi$.
 
-## 6. Quaternion form of the criterion
 
-In quaternion language, the reading of $\beta$ becomes
-
-```math
-\sin\tfrac{\beta}{2}\;\text{and}\;\cos\tfrac{\beta}{2}\;\text{are obtained from}\;
-q_2 c_\alpha\ldots
-```
-
-More usefully, the middle angle can be found from the quaternion components directly, using the fact that $q_0^2+q_1^2+q_2^2+q_3^2 = 1$:
-
-```math
-\sin\beta = 2\,(q_0 q_2 + q_1 q_3)
-```
-
-The angles $\alpha$ and $\gamma$ then come from the quadrant-correct arctangents of combinations of $q_0, q_1, q_2, q_3$.
